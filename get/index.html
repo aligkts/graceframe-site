@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Graceframe</title>
+<meta name="description" content="A verse or prayer on your Home Screen, every day.">
+<meta property="og:title" content="Graceframe">
+<meta property="og:description" content="A verse or prayer on your Home Screen, every day.">
+<meta property="og:image" content="https://aligkts.github.io/graceframe-site/get/icon.png">
+<meta property="og:url" content="https://aligkts.github.io/graceframe-site/get/">
+<script>
+// Phones go straight to their store; everyone else (and anyone without JavaScript) sees both buttons.
+(function () {
+  var ua = navigator.userAgent;
+  var iPad = navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1;
+  if (/iPhone|iPad|iPod/.test(ua) || iPad) location.replace("https://apps.apple.com/app/id6840527043");
+  else if (/Android/.test(ua)) location.replace("https://play.google.com/store/apps/details?id=com.alicious.graceframe");
+})();
+</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F4EDE1;color:#2B2420;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:420px;margin:0 auto;padding:72px 24px 0;text-align:center}
+.icon{width:96px;height:96px;border-radius:22px;display:block;margin:0 auto}
+h1{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-weight:500;font-size:40px;line-height:1.15;margin:26px 0 8px}
+.lede{color:#6B5E52;margin:0}
+.rule{width:28px;height:1px;background:#9A7B4F;margin:30px auto}
+.status{color:#6B5E52;font-size:15px;margin:0 0 18px}
+.store{display:flex;align-items:center;justify-content:center;gap:10px;height:54px;border-radius:27px;font-size:17px;font-weight:600;text-decoration:none;margin:0 0 12px}
+.store svg{width:20px;height:20px}
+.apple{background:#2B2420;color:#F4EDE1}
+.play{border:1px solid #2B2420;color:#2B2420}
+footer{max-width:420px;margin:56px auto 0;padding:0 24px 40px;text-align:center;font-size:15px}
+footer a{color:#6B5E52;text-decoration:none;margin:0 10px}
+@media (prefers-color-scheme:dark){
+body{background:#1B1714;color:#F1E9DC}.lede,.status,footer a{color:#B8AB9B}
+.apple{background:#F1E9DC;color:#1B1714}.play{border-color:#F1E9DC;color:#F1E9DC}}
+</style>
+</head>
+<body>
+<main>
+<img class="icon" src="icon.png" alt="">
+<h1>Graceframe</h1>
+<p class="lede">A verse or prayer on your Home Screen, every day.</p>
+<div class="rule"></div>
+<p class="status">Get it for your phone:</p>
+<a class="store apple" href="https://apps.apple.com/app/id6840527043">
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8s2 .8 3.4.8c1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3-1.5z"/></svg>
+Download on the App Store</a>
+<a class="store play" href="https://play.google.com/store/apps/details?id=com.alicious.graceframe">
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.5v19l10.2-9.5L4 2.5zm11.6 8.2L6.3 2l11.8 6.8-2.5 1.9zm0 2.6l2.5 1.9L6.3 22l9.3-8.7zm3.8-3.7l2.6 1.5c.7.4.7 1.4 0 1.8l-2.6 1.5-2.8-2.4 2.8-2.4z"/></svg>
+Get it on Google Play</a>
+</main>
+<footer><a href="../privacy/">Privacy</a><a href="../terms/">Terms</a><a href="../support/">Support</a></footer>
+</body>
+</html>
