@@ -15,7 +15,15 @@
   var ua = navigator.userAgent;
   var iPad = navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1;
   if (/iPhone|iPad|iPod/.test(ua) || iPad) location.replace("https://apps.apple.com/app/id6840527043");
-  else if (/Android/.test(ua)) location.replace("https://play.google.com/store/apps/details?id=com.alicious.graceframe");
+  else if (/Android/.test(ua)) {
+    var play = "https://play.google.com/store/apps/details?id=com.alicious.graceframe";
+    // In-app browsers (WebView, "; wv)") open the web page for https links: try the Play app
+    // first, and fall back to the web page if nothing took the market: link.
+    if (/; wv\)/.test(ua)) {
+      setTimeout(function () { location.replace(play); }, 1500);
+      location.href = "market://details?id=com.alicious.graceframe";
+    } else location.replace(play);
+  }
 })();
 </script>
 <style>
